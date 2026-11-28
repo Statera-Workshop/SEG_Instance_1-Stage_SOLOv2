@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-seg_instance_1-stage_solov2)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SEG_Instance_1-Stage_SOLOv2
 
 **SOLOv2 - instance segmentation (1-Stage) - training and test evaluation**
